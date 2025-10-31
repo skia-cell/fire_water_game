@@ -1,2 +1,2 @@
 # fire_water_game
-Η εργασία είναι προσομοίωση λαβυρίνθου σε C++ με ncurses. Ο Γρηγοράκης και η Ασημένια κινούνται σε σκοτεινό χάρτη, βρίσκουν κλειδί, αποφεύγουν παγίδες που γίνονται κλουβιά και προσπαθούν να ενωθούν πριν χαθεί ο χρόνος. Όταν συναντηθούν, οι τοίχοι εξαφανίζονται και ακολουθούν τον συντομότερο δρόμο προς τη σκάλα για να αποδράσουν.
+The project is a labyrinth simulation in C++ using ncurses. Gregoris and Asimenia move through a dark maze, searching for a key, avoiding traps that turn into cages, and trying to reunite before time runs out. When they meet, the walls disappear, and they follow the shortest path to the staircase to escape.
